@@ -3,106 +3,183 @@
 exports[`GameWithHooks test cases Render game field by default 1`] = `
 <DocumentFragment>
   <div
-    class="css-1ct4owg"
+    class="css-einvl7"
   >
     <header
-      class="css-1mm4p1j"
+      class="css-1qmutdb"
     >
       <h1
-        class="css-aqrpco"
+        class="css-106vvj0"
       >
         Minesweeper
       </h1>
-      <legend
-        class="css-y5wpvr"
+      <p
+        class="css-1kq2t2q"
       >
         <strong>
           Flag: 
         </strong>
-        <code
-          class="css-1th0bce"
+        <span
+          class="css-0"
         >
-          <span
-            class="css-1eygtyr"
-          >
-            Right Click
-          </span>
-        </code>
-      </legend>
+          right-click or long-press a cell, or switch to Flag mode.
+        </span>
+      </p>
     </header>
     <div
-      class="css-1bh93n8"
+      class="css-1pcccxa"
     >
       <div
-        class="css-1x0xxpv"
+        class="css-i525bp"
       >
         <div
-          class="css-10qcrn4"
+          class="css-qbxriv"
         >
-          undefined
+          <span
+            class="css-15t27v7"
+          >
+            Time
+          </span>
+          <span
+            class="css-1grceeu"
+          >
+            undefined
+          </span>
         </div>
         <select
-          class="css-cvsgr"
+          aria-label="Level"
+          class="css-1uuud8u"
         >
           <option
-            class="css-1ibfzol"
+            class="css-5855se"
             value="beginner"
           >
             beginner
           </option>
           <option
-            class="css-1ibfzol"
+            class="css-5855se"
             value="intermediate"
           >
             intermediate
           </option>
           <option
-            class="css-1ibfzol"
+            class="css-5855se"
             value="expert"
           >
             expert
           </option>
         </select>
         <button
-          class="css-2jpmyz"
+          aria-label="New game"
+          class="css-d0qg37"
+          title="New game"
+          type="button"
         >
           😊
         </button>
         <div
-          class="css-10qcrn4"
+          class="css-qbxriv"
         >
-          NaN
+          <span
+            class="css-15t27v7"
+          >
+            Mines
+          </span>
+          <span
+            class="css-1grceeu"
+          >
+            NaN
+          </span>
         </div>
       </div>
       <div
-        class="css-1p4hvro"
+        aria-label="Tap action"
+        class="css-s53jrb"
+        role="radiogroup"
       >
-        🙁
+        <label
+          class="css-wu00ru"
+        >
+          <input
+            checked=""
+            class="css-1q511cl"
+            name=":r0:"
+            type="radio"
+            value="dig"
+          />
+          <span
+            class="css-bdnz9g"
+            data-mode="dig"
+          >
+            Dig
+          </span>
+        </label>
+        <label
+          class="css-wu00ru"
+        >
+          <input
+            class="css-1q511cl"
+            name=":r0:"
+            type="radio"
+            value="flag"
+          />
+          <span
+            class="css-bdnz9g"
+            data-mode="flag"
+          >
+            Flag
+          </span>
+        </label>
       </div>
       <div
-        class="css-17280v7"
-        size="2"
+        aria-live="polite"
+        class="css-1oy5zds"
+      >
+        <span
+          aria-hidden="true"
+          class="css-k52irt"
+        >
+          🙁
+        </span>
+        <strong
+          class="css-1umxkbd"
+        >
+          Mine hit
+        </strong>
+        <span
+          class="css-1rickml"
+        >
+          Tap to play again
+        </span>
+      </div>
+      <div
+        class="css-1pjyrc6"
       >
         <div
-          class="css-z6puck"
-          data-testid="0,0"
-          role="cell"
-        />
-        <div
-          class="css-z6puck"
-          data-testid="0,1"
-          role="cell"
-        />
-        <div
-          class="css-z6puck"
-          data-testid="1,0"
-          role="cell"
-        />
-        <div
-          class="css-z6puck"
-          data-testid="1,1"
-          role="cell"
-        />
+          class="css-va7igw"
+          size="2"
+        >
+          <div
+            class="css-x28si6"
+            data-testid="0,0"
+            role="cell"
+          />
+          <div
+            class="css-x28si6"
+            data-testid="0,1"
+            role="cell"
+          />
+          <div
+            class="css-x28si6"
+            data-testid="1,0"
+            role="cell"
+          />
+          <div
+            class="css-x28si6"
+            data-testid="1,1"
+            role="cell"
+          />
+        </div>
       </div>
     </div>
   </div>

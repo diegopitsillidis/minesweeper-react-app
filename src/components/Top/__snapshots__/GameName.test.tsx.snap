@@ -3,7 +3,7 @@
 exports[`GameName renders correctly 1`] = `
 <DocumentFragment>
   <h1
-    class="css-aqrpco"
+    class="css-106vvj0"
   >
     Minesweeper
   </h1>

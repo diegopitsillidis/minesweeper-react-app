@@ -1,6 +1,8 @@
 import React, { FC } from 'react';
 import styled from '@emotion/styled';
 
+import { theme } from '@/components/theme';
+
 export interface GameOverProps extends FrameProps {
   /**
    * Click handler
@@ -9,8 +11,10 @@ export interface GameOverProps extends FrameProps {
 }
 
 export const GameOver: FC<GameOverProps> = ({ onClick, isWin }) => (
-  <Frame onClick={onClick} isWin={isWin}>
-    {isWin ? '😎' : '🙁'}
+  <Frame onClick={onClick} isWin={isWin} aria-live="polite">
+    <Face aria-hidden="true">{isWin ? '😎' : '🙁'}</Face>
+    <Title>{isWin ? 'Board cleared' : 'Mine hit'}</Title>
+    <Hint>Tap to play again</Hint>
   </Frame>
 );
 
@@ -22,20 +26,42 @@ interface FrameProps {
 }
 
 const Frame = styled.div<FrameProps>`
-  top: 60%;
+  position: absolute;
+  top: 50%;
   left: 50%;
   z-index: 11;
-  width: 8vw;
-  height: 8vw;
-  font-size: 4vw;
+  transform: translate(-50%, -50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  min-width: 168px;
+  box-sizing: border-box;
+  padding: 14px 20px;
   text-align: center;
   user-select: none;
   cursor: pointer;
-  line-height: 8vw;
-  position: absolute;
-  border-radius: 50%;
   pointer-events: auto;
-  background-color: #d1d1d1;
-  transform: translate(-50%, -50%);
-  border: 1px solid rgba(51, 51, 51, 0.25);
+  color: ${theme.ink};
+  background-color: ${theme.paper2};
+  border: 1px solid ${({ isWin }) => (isWin ? theme.accent : theme.hot)};
+  border-radius: ${theme.radius};
+`;
+
+const Face = styled.span`
+  font-size: 28px;
+  line-height: 1.2;
+`;
+
+const Title = styled.strong`
+  font-size: 1rem;
+  font-weight: 650;
+  letter-spacing: -0.01em;
+`;
+
+const Hint = styled.span`
+  font-family: ${theme.mono};
+  font-size: 0.72rem;
+  letter-spacing: 0.02em;
+  color: ${theme.ink2};
 `;

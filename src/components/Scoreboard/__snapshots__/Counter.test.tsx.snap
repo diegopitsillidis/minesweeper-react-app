@@ -3,9 +3,13 @@
 exports[`Counter renders correctly 1`] = `
 <DocumentFragment>
   <div
-    class="css-10qcrn4"
+    class="css-qbxriv"
   >
-    010
+    <span
+      class="css-1grceeu"
+    >
+      010
+    </span>
   </div>
 </DocumentFragment>
 `;

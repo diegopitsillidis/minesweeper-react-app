@@ -3,63 +3,63 @@
 exports[`Grid renders correctly 1`] = `
 <DocumentFragment>
   <div
-    class="css-1qaavfo"
+    class="css-8ro83k"
     size="3"
   >
     <div
-      class="css-4dvszr"
+      class="css-mlcp5k"
       data-testid="0,0"
       role="cell"
     >
       <div
-        class="css-1dc6pdv"
+        class="css-87jxg9"
       />
     </div>
     <div
-      class="css-u2nlwm"
+      class="css-y0onfi"
       data-testid="0,1"
       role="cell"
     >
       1
     </div>
     <div
-      class="css-1lpo8q3"
+      class="css-7q2zkq"
       data-testid="0,2"
       role="cell"
     />
     <div
-      class="css-u2nlwm"
+      class="css-y0onfi"
       data-testid="1,0"
       role="cell"
     >
       1
     </div>
     <div
-      class="css-u2nlwm"
+      class="css-y0onfi"
       data-testid="1,1"
       role="cell"
     >
       1
     </div>
     <div
-      class="css-u2nlwm"
+      class="css-y0onfi"
       data-testid="1,2"
       role="cell"
     >
       1
     </div>
     <div
-      class="css-z6puck"
+      class="css-x28si6"
       data-testid="2,0"
       role="cell"
     />
     <div
-      class="css-z6puck"
+      class="css-x28si6"
       data-testid="2,1"
       role="cell"
     />
     <div
-      class="css-u2nlwm"
+      class="css-y0onfi"
       data-testid="2,2"
       role="cell"
     >

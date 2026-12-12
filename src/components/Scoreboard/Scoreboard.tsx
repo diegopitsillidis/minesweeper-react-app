@@ -43,18 +43,21 @@ export const Scoreboard: FC<ScoreboardProps> = ({
     onChangeLevel: onChange
 }) => (
     <Wrapper>
-        <Counter>{time}</Counter>
+        <Counter label="Time">{time}</Counter>
         <Level onChange={onChange} value={defaultLevel}>
             {levels}
         </Level>
         <Reset onReset={onReset}/>
-        <Counter>{bombs}</Counter>
+        <Counter label="Mines">{bombs}</Counter>
     </Wrapper>
 );
 
 const Wrapper = styled.div`
     display: flex;
-    width: max-content;
-    padding-bottom: 2vw;
+    align-items: center;
     justify-content: space-between;
+    gap: 8px;
+    & > :last-child {
+        text-align: right;
+    }
 `;

@@ -3,7 +3,7 @@
 exports[`Cell component check Cell renders correctly 1`] = `
 <DocumentFragment>
   <div
-    class="css-1lpo8q3"
+    class="css-7q2zkq"
     data-testid="1,1"
     role="cell"
   />
@@ -13,7 +13,7 @@ exports[`Cell component check Cell renders correctly 1`] = `
 exports[`Cell component check Cell renders correctly 2`] = `
 <DocumentFragment>
   <div
-    class="css-u2nlwm"
+    class="css-y0onfi"
     data-testid="1,1"
     role="cell"
   >
@@ -25,7 +25,7 @@ exports[`Cell component check Cell renders correctly 2`] = `
 exports[`Cell component check Cell renders correctly 3`] = `
 <DocumentFragment>
   <div
-    class="css-5g2ady"
+    class="css-1xnm3pa"
     data-testid="1,1"
     role="cell"
   >
@@ -37,7 +37,7 @@ exports[`Cell component check Cell renders correctly 3`] = `
 exports[`Cell component check Cell renders correctly 4`] = `
 <DocumentFragment>
   <div
-    class="css-1q4cji1"
+    class="css-14tiihe"
     data-testid="1,1"
     role="cell"
   >
@@ -49,7 +49,7 @@ exports[`Cell component check Cell renders correctly 4`] = `
 exports[`Cell component check Cell renders correctly 5`] = `
 <DocumentFragment>
   <div
-    class="css-1q4cji1"
+    class="css-3jxsv2"
     data-testid="1,1"
     role="cell"
   >
@@ -61,7 +61,7 @@ exports[`Cell component check Cell renders correctly 5`] = `
 exports[`Cell component check Cell renders correctly 6`] = `
 <DocumentFragment>
   <div
-    class="css-azx6mm"
+    class="css-l315i3"
     data-testid="1,1"
     role="cell"
   >
@@ -73,7 +73,7 @@ exports[`Cell component check Cell renders correctly 6`] = `
 exports[`Cell component check Cell renders correctly 7`] = `
 <DocumentFragment>
   <div
-    class="css-1uace8d"
+    class="css-1d9iiyb"
     data-testid="1,1"
     role="cell"
   >
@@ -85,7 +85,7 @@ exports[`Cell component check Cell renders correctly 7`] = `
 exports[`Cell component check Cell renders correctly 8`] = `
 <DocumentFragment>
   <div
-    class="css-1kfnh9n"
+    class="css-1jceivb"
     data-testid="1,1"
     role="cell"
   >
@@ -97,7 +97,7 @@ exports[`Cell component check Cell renders correctly 8`] = `
 exports[`Cell component check Cell renders correctly 9`] = `
 <DocumentFragment>
   <div
-    class="css-13jrbab"
+    class="css-ku9xuu"
     data-testid="1,1"
     role="cell"
   >
@@ -109,12 +109,12 @@ exports[`Cell component check Cell renders correctly 9`] = `
 exports[`Cell component check Cell renders correctly 10`] = `
 <DocumentFragment>
   <div
-    class="css-4dvszr"
+    class="css-mlcp5k"
     data-testid="1,1"
     role="cell"
   >
     <div
-      class="css-1dc6pdv"
+      class="css-87jxg9"
     />
   </div>
 </DocumentFragment>
@@ -123,7 +123,7 @@ exports[`Cell component check Cell renders correctly 10`] = `
 exports[`Cell component check Cell renders correctly 11`] = `
 <DocumentFragment>
   <div
-    class="css-z6puck"
+    class="css-x28si6"
     data-testid="1,1"
     role="cell"
   />
@@ -133,12 +133,12 @@ exports[`Cell component check Cell renders correctly 11`] = `
 exports[`Cell component check Cell renders correctly 12`] = `
 <DocumentFragment>
   <div
-    class="css-z6puck"
+    class="css-x28si6"
     data-testid="1,1"
     role="cell"
   >
     <div
-      class="css-ku5bwe"
+      class="css-14b48ga"
     />
   </div>
 </DocumentFragment>
@@ -147,12 +147,12 @@ exports[`Cell component check Cell renders correctly 12`] = `
 exports[`Cell component check Cell renders correctly 13`] = `
 <DocumentFragment>
   <div
-    class="css-z6puck"
+    class="css-x28si6"
     data-testid="1,1"
     role="cell"
   >
     <div
-      class="css-zg1lfy"
+      class="css-l2y83l"
     />
   </div>
 </DocumentFragment>
@@ -161,7 +161,7 @@ exports[`Cell component check Cell renders correctly 13`] = `
 exports[`Cell component check Closed Frame renders correctly 1`] = `
 <DocumentFragment>
   <div
-    class="css-c2xsnk"
+    class="css-n6fb3x"
   />
 </DocumentFragment>
 `;
@@ -169,7 +169,7 @@ exports[`Cell component check Closed Frame renders correctly 1`] = `
 exports[`Cell component check Closed Frame renders correctly 2`] = `
 <DocumentFragment>
   <div
-    class="css-c2xsnk"
+    class="css-n6fb3x"
   />
 </DocumentFragment>
 `;
@@ -177,7 +177,7 @@ exports[`Cell component check Closed Frame renders correctly 2`] = `
 exports[`Cell component check Closed Frame renders correctly 3`] = `
 <DocumentFragment>
   <div
-    class="css-c2xsnk"
+    class="css-n6fb3x"
   />
 </DocumentFragment>
 `;
@@ -185,7 +185,7 @@ exports[`Cell component check Closed Frame renders correctly 3`] = `
 exports[`Cell component check Closed Frame renders correctly 4`] = `
 <DocumentFragment>
   <div
-    class="css-c2xsnk"
+    class="css-n6fb3x"
   />
 </DocumentFragment>
 `;
@@ -193,7 +193,7 @@ exports[`Cell component check Closed Frame renders correctly 4`] = `
 exports[`Cell component check Closed Frame renders correctly 5`] = `
 <DocumentFragment>
   <div
-    class="css-c2xsnk"
+    class="css-n6fb3x"
   />
 </DocumentFragment>
 `;
@@ -201,7 +201,7 @@ exports[`Cell component check Closed Frame renders correctly 5`] = `
 exports[`Cell component check Closed Frame renders correctly 6`] = `
 <DocumentFragment>
   <div
-    class="css-c2xsnk"
+    class="css-n6fb3x"
   />
 </DocumentFragment>
 `;
@@ -209,7 +209,7 @@ exports[`Cell component check Closed Frame renders correctly 6`] = `
 exports[`Cell component check Closed Frame renders correctly 7`] = `
 <DocumentFragment>
   <div
-    class="css-c2xsnk"
+    class="css-n6fb3x"
   />
 </DocumentFragment>
 `;
@@ -217,7 +217,7 @@ exports[`Cell component check Closed Frame renders correctly 7`] = `
 exports[`Cell component check Closed Frame renders correctly 8`] = `
 <DocumentFragment>
   <div
-    class="css-c2xsnk"
+    class="css-n6fb3x"
   />
 </DocumentFragment>
 `;
@@ -225,7 +225,7 @@ exports[`Cell component check Closed Frame renders correctly 8`] = `
 exports[`Cell component check Closed Frame renders correctly 9`] = `
 <DocumentFragment>
   <div
-    class="css-c2xsnk"
+    class="css-n6fb3x"
   />
 </DocumentFragment>
 `;
@@ -233,7 +233,7 @@ exports[`Cell component check Closed Frame renders correctly 9`] = `
 exports[`Cell component check Closed Frame renders correctly 10`] = `
 <DocumentFragment>
   <div
-    class="css-c2xsnk"
+    class="css-n6fb3x"
   />
 </DocumentFragment>
 `;
@@ -241,7 +241,7 @@ exports[`Cell component check Closed Frame renders correctly 10`] = `
 exports[`Cell component check Closed Frame renders correctly 11`] = `
 <DocumentFragment>
   <div
-    class="css-c2xsnk"
+    class="css-n6fb3x"
   />
 </DocumentFragment>
 `;
@@ -249,7 +249,7 @@ exports[`Cell component check Closed Frame renders correctly 11`] = `
 exports[`Cell component check Closed Frame renders correctly 12`] = `
 <DocumentFragment>
   <div
-    class="css-c2xsnk"
+    class="css-n6fb3x"
   />
 </DocumentFragment>
 `;
@@ -257,7 +257,7 @@ exports[`Cell component check Closed Frame renders correctly 12`] = `
 exports[`Cell component check Closed Frame renders correctly 13`] = `
 <DocumentFragment>
   <div
-    class="css-c2xsnk"
+    class="css-n6fb3x"
   />
 </DocumentFragment>
 `;

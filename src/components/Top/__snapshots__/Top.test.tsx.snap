@@ -3,29 +3,25 @@
 exports[`Legend renders correctly 1`] = `
 <DocumentFragment>
   <header
-    class="css-1mm4p1j"
+    class="css-1qmutdb"
   >
     <h1
-      class="css-aqrpco"
+      class="css-106vvj0"
     >
       Minesweeper
     </h1>
-    <legend
-      class="css-y5wpvr"
+    <p
+      class="css-1kq2t2q"
     >
       <strong>
         Flag: 
       </strong>
-      <code
-        class="css-1th0bce"
+      <span
+        class="css-0"
       >
-        <span
-          class="css-1eygtyr"
-        >
-          Right Click
-        </span>
-      </code>
-    </legend>
+        Right Click
+      </span>
+    </p>
   </header>
 </DocumentFragment>
 `;

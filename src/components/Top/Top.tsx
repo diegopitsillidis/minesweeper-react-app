@@ -17,8 +17,16 @@ export const Top: FC<TopComponentType> = ({
     </Header>
 );
 
+/**
+ * width: 0 + min-width: 100% lets the header wrap to the board's width
+ * instead of widening the page with a long legend line
+ */
 const Header = styled.header`
-    text-align: center;
-    position: relative;
-    display: inline-block;
+    width: 0;
+    min-width: 100%;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    padding: 0 2px;
 `;

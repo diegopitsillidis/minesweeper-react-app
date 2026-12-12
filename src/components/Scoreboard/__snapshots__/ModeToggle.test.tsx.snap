@@ -1,0 +1,45 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`ModeToggle renders Dig and Flag with the current mode checked 1`] = `
+<DocumentFragment>
+  <div
+    aria-label="Tap action"
+    class="css-s53jrb"
+    role="radiogroup"
+  >
+    <label
+      class="css-wu00ru"
+    >
+      <input
+        checked=""
+        class="css-1q511cl"
+        name=":r0:"
+        type="radio"
+        value="dig"
+      />
+      <span
+        class="css-bdnz9g"
+        data-mode="dig"
+      >
+        Dig
+      </span>
+    </label>
+    <label
+      class="css-wu00ru"
+    >
+      <input
+        class="css-1q511cl"
+        name=":r0:"
+        type="radio"
+        value="flag"
+      />
+      <span
+        class="css-bdnz9g"
+        data-mode="flag"
+      >
+        Flag
+      </span>
+    </label>
+  </div>
+</DocumentFragment>
+`;

@@ -1,13 +1,41 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
 body {
   margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
+  background: #eceae4;
+  color: #0e0f12;
+  font-family: 'Mona Sans Variable', 'Mona Sans', system-ui, -apple-system,
+    'Segoe UI', sans-serif;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
 
+/* contain children's margins, so the height posted to the parent page is the whole game */
+#root {
+  display: flow-root;
+}
+
+/* inside the portfolio's iframe the frame is sized to fit, so the page itself never scrolls */
+html.embedded,
+html.embedded body {
+  overflow: hidden;
+}
+
+::selection {
+  background: #2f3fe0;
+  color: #f3f1ec;
+}
+
 code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+  font-family: 'JetBrains Mono Variable', 'JetBrains Mono', ui-monospace,
     monospace;
 }

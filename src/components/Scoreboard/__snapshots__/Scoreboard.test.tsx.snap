@@ -3,44 +3,66 @@
 exports[`Scoreboard renders correctly 1`] = `
 <DocumentFragment>
   <div
-    class="css-1x0xxpv"
+    class="css-i525bp"
   >
     <div
-      class="css-10qcrn4"
+      class="css-qbxriv"
     >
-      000
+      <span
+        class="css-15t27v7"
+      >
+        Time
+      </span>
+      <span
+        class="css-1grceeu"
+      >
+        000
+      </span>
     </div>
     <select
-      class="css-cvsgr"
+      aria-label="Level"
+      class="css-1uuud8u"
     >
       <option
-        class="css-1ibfzol"
+        class="css-5855se"
         value="beginnner"
       >
         beginnner
       </option>
       <option
-        class="css-1ibfzol"
+        class="css-5855se"
         value="intermediate"
       >
         intermediate
       </option>
       <option
-        class="css-1ibfzol"
+        class="css-5855se"
         value="expert"
       >
         expert
       </option>
     </select>
     <button
-      class="css-2jpmyz"
+      aria-label="New game"
+      class="css-d0qg37"
+      title="New game"
+      type="button"
     >
       😊
     </button>
     <div
-      class="css-10qcrn4"
+      class="css-qbxriv"
     >
-      10
+      <span
+        class="css-15t27v7"
+      >
+        Mines
+      </span>
+      <span
+        class="css-1grceeu"
+      >
+        10
+      </span>
     </div>
   </div>
 </DocumentFragment>

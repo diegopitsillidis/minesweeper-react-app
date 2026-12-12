@@ -3,22 +3,23 @@
 exports[`Level renders correctly 1`] = `
 <DocumentFragment>
   <select
-    class="css-cvsgr"
+    aria-label="Level"
+    class="css-1uuud8u"
   >
     <option
-      class="css-1ibfzol"
+      class="css-5855se"
       value="beginner"
     >
       beginner
     </option>
     <option
-      class="css-1ibfzol"
+      class="css-5855se"
       value="intermediate"
     >
       intermediate
     </option>
     <option
-      class="css-1ibfzol"
+      class="css-5855se"
       value="expert"
     >
       expert
